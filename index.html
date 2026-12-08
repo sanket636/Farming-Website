@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenHarvest Farms</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="favicon.ico" rel="icon">
+  <style>
+    :root { --green:#2e7d32; --light:#f1f8e9; --gold:#f9a825; }
+    html { scroll-behavior:smooth; }
+    body { font-family:'Segoe UI', sans-serif; color:#333; }
+    .navbar { background:var(--green); }
+    .navbar-brand, .nav-link { color:#fff !important; font-weight:500; }
+    .nav-link:hover { color:var(--gold) !important; }
+    .hero {
+      min-height:100vh; display:flex; align-items:center; color:#fff; text-align:center;
+      background:linear-gradient(rgba(20,60,20,.65), rgba(20,60,20,.65)),
+        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=70') center/cover no-repeat;
+      background-color:#2e7d32;
+    }
+    .hero h1 { font-size:clamp(2.2rem, 6vw, 4rem); font-weight:700; }
+    .btn-gold { background:var(--gold); color:#222; font-weight:600; border:none; }
+    .btn-gold:hover { background:#fbc02d; }
+    section { padding:80px 0; }
+    .section-title { font-weight:700; color:var(--green); margin-bottom:10px; }
+    .section-sub { color:#777; margin-bottom:40px; }
+    .bg-soft { background:var(--light); }
+    .card-farm { border:none; border-radius:15px; box-shadow:0 4px 15px rgba(0,0,0,.08); transition:.3s; height:100%; }
+    .card-farm:hover { transform:translateY(-8px); box-shadow:0 10px 25px rgba(0,0,0,.15); }
+    .icon { font-size:3rem; }
+    .stats { background:var(--green); color:#fff; }
+    .stats h2 { font-weight:700; color:var(--gold); }
+    .testimonial { background:#fff; border-radius:15px; padding:25px; box-shadow:0 4px 15px rgba(0,0,0,.08); height:100%; }
+    footer { background:#1b3d1d; color:#ccc; padding:30px 0; }
+    footer a { color:var(--gold); text-decoration:none; }
+    #topBtn { position:fixed; bottom:20px; right:20px; display:none; z-index:99; border-radius:50%; width:45px; height:45px; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home">🌾 GreenHarvest</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="container">
+    <h1>Fresh From Our Farm To Your Table</h1>
+    <p class="lead my-4">Organic vegetables, fruits and dairy grown with care and sustainable farming.</p>
+    <a href="#products" class="btn btn-gold btn-lg me-2">Our Products</a>
+    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Us</a>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-6">
+        <img src="https://images.unsplash.com/photo-1574943320219-553eb213f72d?auto=format&fit=crop&w=800&q=70"
+             class="img-fluid rounded-4 shadow" alt="Farm field" onerror="this.style.display='none'">
+      </div>
+      <div class="col-md-6">
+        <h2 class="section-title">About Our Farm</h2>
+        <p>For over 25 years, GreenHarvest Farms has been growing healthy, chemical-free food using natural methods that protect the soil and the environment.</p>
+        <p>Our family of farmers works every day to bring you the freshest produce, harvested at the right time and delivered straight to you.</p>
+        <ul class="list-unstyled">
+          <li>✅ 100% Organic Certified</li>
+          <li>✅ Sustainable Farming Practices</li>
+          <li>✅ Fresh Daily Harvest</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="bg-soft">
+  <div class="container text-center">
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-sub">Everything you need from a trusted farm</p>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3"><div class="card card-farm p-4"><div class="icon">🥕</div><h5 class="mt-3">Organic Farming</h5><p>Pesticide-free crops grown naturally.</p></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="card card-farm p-4"><div class="icon">🚜</div><h5 class="mt-3">Modern Equipment</h5><p>Smart machinery for better yield.</p></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="card card-farm p-4"><div class="icon">🚚</div><h5 class="mt-3">Home Delivery</h5><p>Fresh produce delivered to your door.</p></div></div>
+      <div class="col-sm-6 col-lg-3"><div class="card card-farm p-4"><div class="icon">🌱</div><h5 class="mt-3">Farm Consulting</h5><p>Expert advice for growing better crops.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="container text-center">
+    <h2 class="section-title">Our Products</h2>
+    <p class="section-sub">Pick your favourites and add them to your order</p>
+    <div class="row g-4" id="productList"></div>
+    <div class="mt-4"><span class="badge bg-success fs-6">Items in cart: <span id="cartCount">0</span></span></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats text-center">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-6 col-md-3"><h2 class="counter" data-target="25">0</h2><p>Years Experience</p></div>
+      <div class="col-6 col-md-3"><h2 class="counter" data-target="500">0</h2><p>Acres of Land</p></div>
+      <div class="col-6 col-md-3"><h2 class="counter" data-target="3000">0</h2><p>Happy Customers</p></div>
+      <div class="col-6 col-md-3"><h2 class="counter" data-target="40">0</h2><p>Crop Varieties</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="bg-soft">
+  <div class="container text-center">
+    <h2 class="section-title">What Customers Say</h2>
+    <p class="section-sub">Trusted by families and local businesses</p>
+    <div class="row g-4">
+      <div class="col-md-4"><div class="testimonial"><p>"The vegetables are so fresh and tasty. I'll never buy from a supermarket again!"</p><strong>– Anita S.</strong><div>⭐⭐⭐⭐⭐</div></div></div>
+      <div class="col-md-4"><div class="testimonial"><p>"Great quality milk and fruits. Delivery is always on time."</p><strong>– Rahul M.</strong><div>⭐⭐⭐⭐⭐</div></div></div>
+      <div class="col-md-4"><div class="testimonial"><p>"Their farming advice doubled my crop yield. Highly recommended."</p><strong>– Suresh P.</strong><div>⭐⭐⭐⭐</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title text-center">Contact Us</h2>
+    <p class="section-sub text-center">Questions or orders? Send us a message.</p>
+    <div class="row g-5">
+      <div class="col-md-5">
+        <p>📍 Pune, Maharashtra, India</p>
+        <p>📞 +91 9922115566</p>
+        <p>✉️ info@greenharvest.com</p>
+        <p>🕒 Mon – Sun: 7:00 AM – 9:00 PM</p>
+      </div>
+      <div class="col-md-7">
+        <form id="contactForm" novalidate>
+          <div class="mb-3"><input type="text" id="name" class="form-control" placeholder="Your Name" required></div>
+          <div class="mb-3"><input type="email" id="email" class="form-control" placeholder="Your Email" required></div>
+          <div class="mb-3"><textarea id="message" rows="4" class="form-control" placeholder="Your Message" required></textarea></div>
+          <button type="submit" class="btn btn-success px-4">Send Message</button>
+          <div id="formMsg" class="mt-3"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+  <div class="container">
+    <p class="mb-1">© <span id="year"></span> GreenHarvest Farms. All rights reserved.</p>
+    <small>Design and Developed By Sanket Patil for farmers · <a href="#home">Back to top</a></small>
+  </div>
+</footer>
+
+<button id="topBtn" class="btn btn-warning">↑</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Products
+  const products = [
+    { icon:"🍅", name:"Fresh Tomatoes", price:"₹40 / kg" },
+    { icon:"🥛", name:"Farm Milk",      price:"₹60 / litre" },
+    { icon:"🌽", name:"Sweet Corn",     price:"₹30 / kg" },
+    { icon:"🍎", name:"Organic Apples", price:"₹150 / kg" },
+    { icon:"🥔", name:"Potatoes",       price:"₹25 / kg" },
+    { icon:"🥚", name:"Free-Range Eggs",price:"₹90 / dozen" },
+    { icon:"🍯", name:"Pure Honey",     price:"₹350 / jar" },
+    { icon:"🌾", name:"Wheat Grain",    price:"₹35 / kg" }
+  ];
+  const list = document.getElementById('productList');
+  let cart = 0;
+  products.forEach(p => {
+    list.innerHTML += `
+      <div class="col-sm-6 col-lg-3">
+        <div class="card card-farm p-4">
+          <div class="icon">${p.icon}</div>
+          <h5 class="mt-3">${p.name}</h5>
+          <p class="text-success fw-bold">${p.price}</p>
+          <button class="btn btn-success add-btn">Add to Cart</button>
+        </div>
+      </div>`;
+  });
+  list.addEventListener('click', e => {
+    if (e.target.classList.contains('add-btn')) {
+      cart++;
+      document.getElementById('cartCount').textContent = cart;
+    }
+  });
+
+  // Counter animation
+  const counters = document.querySelectorAll('.counter');
+  let counted = false;
+  function runCounters() {
+    counters.forEach(c => {
+      const target = +c.dataset.target;
+      let n = 0;
+      const step = Math.ceil(target / 100);
+      const timer = setInterval(() => {
+        n += step;
+        if (n >= target) { n = target; clearInterval(timer); }
+        c.textContent = n + (target >= 500 ? "+" : "");
+      }, 20);
+    });
+  }
+  const statsSection = document.querySelector('.stats');
+  new IntersectionObserver((entries) => {
+    if (entries[0].isIntersecting && !counted) { counted = true; runCounters(); }
+  }, { threshold: 0.4 }).observe(statsSection);
+
+  // Contact form validation
+  document.getElementById('contactForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const msg = document.getElementById('message').value.trim();
+    const out = document.getElementById('formMsg');
+    if (!name || !/^\S+@\S+\.\S+$/.test(email) || !msg) {
+      out.innerHTML = '<div class="alert alert-danger">Please fill all fields with a valid email.</div>';
+      return;
+    }
+    out.innerHTML = '<div class="alert alert-success">Thank you, ' + name + '! We will contact you soon.</div>';
+    e.target.reset();
+  });
+
+  // Back to top button + year
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', () => {
+    topBtn.style.display = window.scrollY > 400 ? 'block' : 'none';
+  });
+  topBtn.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Close mobile menu after clicking a link
+  document.querySelectorAll('.nav-link').forEach(l => l.addEventListener('click', () => {
+    const m = document.getElementById('menu');
+    if (m.classList.contains('show')) new bootstrap.Collapse(m).hide();
+  }));
+</script>
+</body>
+</html>
